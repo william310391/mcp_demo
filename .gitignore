@@ -1,0 +1,121 @@
+
+# =====================================
+# .NET / C#
+# =====================================
+
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+[Ll]og/
+
+# Compilación
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+artifacts/
+
+# Publicaciones
+publish/
+[Pp]ublish/
+
+# =====================================
+# Visual Studio
+# =====================================
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+
+# =====================================
+# Visual Studio Code
+# =====================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+
+# =====================================
+# Rider / JetBrains
+# =====================================
+
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# =====================================
+# NuGet
+# =====================================
+
+*.nupkg
+*.snupkg
+.nuget/
+
+# =====================================
+# MCP Configuration / Secrets
+# =====================================
+
+.env
+.env.*
+!.env.example
+
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# Certificados y claves
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+
+# =====================================
+# Runtime / Temporary
+# =====================================
+
+*.log
+*.tmp
+*.temp
+*.cache
+*.pid
+
+# =====================================
+# Node.js (si MCP usa herramientas Node)
+# =====================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================================
+# OS
+# =====================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================
+# Tests / Coverage
+# =====================================
+
+TestResults/
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# =====================================
+# Docker
+# =====================================
+
+docker-compose.override.yml
