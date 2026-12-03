@@ -2,7 +2,7 @@
 using ModelContextProtocol.Server;
 using System.ComponentModel;
 
-internal class CustomerTools()
+public class CustomerTools
 {
     //buscar proceso apartuir del puerto de inspector mcp
     //netstat -ano | findstr :6274
@@ -21,7 +21,26 @@ internal class CustomerTools()
         dotnet build "D:\proyectos_MCP\mcp_demo\mcp_demo\mcp_demo.csproj"
         npx @modelcontextprotocol/inspector dotnet run --project "D:\proyectos_MCP\mcp_demo\mcp_demo\mcp_demo.csproj"
         dotnet publish "D:\proyectos_MCP\mcp_demo\mcp_demo\mcp_demo.csproj" -c Release -r win-x64 --self-contained true -o "D:\proyectos_MCP\publicacion"
-        dotnet publish -c Release -o publish
+        
+
+dentro de la carpeta del proyecto
+    dotnet build -c Release 
+    dotnet publish -c Release -o publish
+    taskkill /PID 31516 /F
+
+      "mcpServers": {
+    "mcp_demo": {
+      "command": "dotnet",
+      "args": [
+        "D:\\proyectos_MCP\\mcp_demo\\mcp_demo\\bin\\Release\\net11.0\\win-x64\\mcp_demo.dll"
+      ]
+    }
+  }
+
+
+    tambien de debe salir del claude para que se apliquen los cambios de la publicacion,
+    y volver a entrar al claude para que se apliquen los cambios de la publicacion
+
      */
 
 
@@ -48,9 +67,9 @@ internal class CustomerTools()
         repository.GetOrdersForCustomer(customerID);
 
 
-    [McpServerTool]
-    [Description("envia una respuesta demo")]
-    public string Ping() => "pong";
+    //[McpServerTool]
+    //[Description("envia una respuesta demo")]
+    //public string Ping() => "pong";
 
 
 }
